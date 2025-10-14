@@ -25,23 +25,14 @@
 
 ---
 
-### 🧩 Featured Projects
-🌐 [**SIGEMA** – Internship Performance Evaluation System](https://github.com/mylyyyyy/sigema-project)  
-📊 [**Monografi Kelurahan App** – Data Management Dashboard](https://github.com/mylyyyyy/monografi-app)  
-🤖 [**Hoax Detection AI** – Fake News Classification Model](https://github.com/mylyyyyy/hoax-detector)
-
----
-
 ### 📈 GitHub Stats
-![Mellyana's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mylyyyyy&show_icons=true&theme=radical)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mylyyyyy&layout=compact&theme=radical)
 
 ---
 
 ### 📫 Connect With Me
 [![Email](https://img.shields.io/badge/Email-tundjungmelly%40gmail.com-c14438?logo=gmail&logoColor=white)](mailto:tundjungmelly@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mellyana-blue?logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-orange)](https://your-portfolio-link.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mellyana-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mellyana-tundjung-97482325b/)
 
 ---
 
