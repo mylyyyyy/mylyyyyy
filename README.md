@@ -5,7 +5,7 @@
 
 ---
 
-### 🚀 About Me
+###  About Me
 - 💡 Experienced in **Laravel**, **React**, and **Tailwind CSS**
 - 🧠 Interested in **Artificial Intelligence**, especially **Deep Learning** and **NLP**
 - 🌱 Currently exploring **Next.js** and **Machine Learning deployment**
@@ -13,7 +13,7 @@
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?logo=tailwind-css&logoColor=white)
@@ -25,12 +25,7 @@
 
 ---
 
-### 📈 GitHub Stats
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mylyyyyy&layout=compact&theme=radical)
-
----
-
-### 📫 Connect With Me
+### Connect With Me
 [![Email](https://img.shields.io/badge/Email-tundjungmelly%40gmail.com-c14438?logo=gmail&logoColor=white)](mailto:tundjungmelly@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mellyana-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mellyana-tundjung-97482325b/)
 
