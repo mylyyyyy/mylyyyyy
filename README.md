@@ -6,10 +6,10 @@
 ---
 
 ###  About Me
-- 💡 Experienced in **Laravel**, **React**, and **Tailwind CSS**
-- 🧠 Interested in **Artificial Intelligence**, especially **Deep Learning** and **NLP**
-- 🌱 Currently exploring **Next.js** and **Machine Learning deployment**
-- ⚙️ Love turning complex ideas into elegant, functional systems
+- Experienced in **Laravel**, **React**, and **Tailwind CSS**
+- Interested in **Artificial Intelligence**, especially **Deep Learning** and **NLP**
+- Currently exploring **Next.js** and **Machine Learning deployment**
+- Love turning complex ideas into elegant, functional systems
 
 ---
 
