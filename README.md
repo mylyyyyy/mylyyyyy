@@ -1,16 +1,4 @@
 # 👋 Hi there, I'm Mellyana!
-
-🎓 **Informatics Engineer** specialized in **Website and AI Development**  
-💻 Passionate about building clean, efficient, and intelligent web applications.
-
----
-
-###  About Me
-- Experienced in **Laravel**, **React**, and **Tailwind CSS**
-- Interested in **Artificial Intelligence**, especially **Deep Learning** and **NLP**
-- Currently exploring **Next.js** and **Machine Learning deployment**
-- Love turning complex ideas into elegant, functional systems
-
 ---
 
 ### Tech Stack
